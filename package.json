@@ -1,23 +1,27 @@
 {
-  "name": "ai-resume-analyzer",
+  "name": "smarthire",
   "private": true,
   "type": "module",
   "scripts": {
     "build": "react-router build",
     "dev": "react-router dev",
     "start": "react-router-serve ./build/server/index.js",
-    "typecheck": "react-router typegen && tsc"
+    "typecheck": "react-router typegen && tsc",
+    "server": "node server/index.js"
   },
   "dependencies": {
     "@react-router/node": "^7.5.3",
     "@react-router/serve": "^7.5.3",
     "clsx": "^2.1.1",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
     "isbot": "^5.1.27",
     "pdfjs-dist": "^5.3.93",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-dropzone": "^14.3.8",
     "react-router": "^7.5.3",
+    "recharts": "^2.15.4",
     "tailwind-merge": "^3.3.1",
     "zustand": "^5.0.6"
   },
